@@ -4,6 +4,9 @@ An opinionated 300mm PCB ruler.
 
 ![](render/render1_cropped.png)
 
+<img width="1163" height="237" alt="Screenshot 2026-09-27 at 3 54 18 PM" src="https://github.com/user-attachments/assets/3d7c794a-21d4-488b-8077-18565eddda19" />
+
+
 It has:
 
  - mm tick marks
